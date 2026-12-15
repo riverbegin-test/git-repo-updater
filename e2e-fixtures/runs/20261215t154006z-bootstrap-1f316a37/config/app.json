@@ -1,0 +1,28 @@
+{
+  "batch": "foxtrot",
+  "checks": [
+    "deleted paths are gone from the next diff",
+    "the state file advances to the next scenario",
+    "added lines are visible to the keyword scan"
+  ],
+  "features": [
+    "baseline-update",
+    "toml-profile",
+    "html-preview"
+  ],
+  "fixture": true,
+  "fixture_window": {
+    "max_operations": 14,
+    "retain_run_dirs": 1
+  },
+  "limits": {
+    "max_bytes": 65536,
+    "max_files": 8
+  },
+  "profile": "safe",
+  "run_id": "20261215t154006z-bootstrap-1f316a37",
+  "scenario": "bootstrap",
+  "seed_tag": "60ca99a5",
+  "theme": "quartz",
+  "variant": "format coverage sweep"
+}
