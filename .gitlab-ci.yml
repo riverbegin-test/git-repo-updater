@@ -1,0 +1,28 @@
+# oss-ci 标准模板（v1 / 2026-12-08）
+#
+# 约束：
+# - 本文件在所有 oss 仓必须逐字一致，不写仓库特有内容。
+# - 仓库级 job 只写 .gitlab-ci/ci.yml；本文件只负责 include 与公共配置。
+# - 公共标签固定为 oss-ci；所有 group runner 必须带该标签。
+# - 执行器专用标签只用于特定 job：oss-ci-docker / oss-ci-k8s-pod。
+# - 默认镜像 alpine:3.20；runner 侧必须配置可用的 Docker registry mirror。
+#
+# 本文件是空骨架：只 include 仓库级 ci.yml，不定义具体作业。
+# stages 由 .gitlab-ci/ci.yml 定义，避免主文件覆盖仓库级 stage 列表。
+
+include:
+  - local: .gitlab-ci/ci.yml
+
+workflow:
+  rules:
+    # 分支已有打开的 MR 时只跑 MR pipeline，避免 push 与 MR 双份流水线
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+      when: never
+    - if: $CI_COMMIT_BRANCH
+
+default:
+  tags:
+    - oss-ci
+  image: alpine:3.20
+  interruptible: true

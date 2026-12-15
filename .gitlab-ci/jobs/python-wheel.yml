@@ -1,0 +1,97 @@
+# Python wheel 构建 + Nexus raw 仓库上传（可复用 job 文件）
+#
+# 用法：
+#   1. 把本文件放到目标仓 .gitlab-ci/jobs/python-wheel.yml；
+#   2. 在 .gitlab-ci/ci.yml 里 include 本文件，并在 stages 中补齐 build / upload：
+#        include:
+#          - local: .gitlab-ci/jobs/python-wheel.yml
+#        stages:
+#          - precheck
+#          - build
+#          - upload
+#   3. 本文件不定义 stages（stages 只在 ci.yml 定义，避免 include 合并时被覆盖）。
+#      scripts/apply-staging-ci.ps1 会一次性写好 ci.yml 与这三份文件。
+#
+# 依赖的 CI/CD 变量（项目 Settings → CI/CD → Variables）：
+#   NEXUS_URL       Nexus 根地址，非密，例：http://repos.riverbegin.cn
+#   NEXUS_REPO      raw hosted 仓库名，非密，例：pipeline-release
+#   NEXUS_USERNAME  Nexus 上传账号（masked）
+#   NEXUS_PASSWORD  Nexus 上传密码（masked + protected）
+#   protected=true 的变量只注入受保护分支（main）的 pipeline，正好对应下面的 rules。
+#
+# 上传路径约定（raw hosted 仓库内）：
+#   <CI_PROJECT_NAMESPACE>/<CI_PROJECT_NAME>/<UTC 时间戳>/<whl>
+#   <CI_PROJECT_NAMESPACE>/<CI_PROJECT_NAME>/<UTC 时间戳>/<whl>.sha256
+#   时间戳格式：date -u +%Y%m%dT%H%M%SZ，例 20261210T101500Z。
+#   例：oss/oss-demo/git-repo-updater/20261210T101500Z/git_repo_updater-1.0.0-py3-none-any.whl
+#
+# 触发约定：只有 push 到 main 才构建并上传；MR pipeline / 其他分支不产出产物，
+# 避免评审分支往 Nexus 写垃圾包。
+
+build-wheel:
+  stage: build
+  # 2026-12-11 实测：runner 的 docker daemon 拉不到 docker.io（registry-1.docker.io 连接被重置），
+  # `python:3.12-alpine` 会红在 prepare_executor。这里改用根模板默认的 alpine:3.20
+  # （runner 已有缓存、precheck 已验证可跑），在容器内 apk 装 Python 3.12 再建 wheel。
+  # 如果以后 runner 配好 Docker registry mirror，可换回 python:3.12-alpine 省掉 apk 步骤。
+  image: alpine:3.20
+  before_script:
+    - |
+      set -eu
+      # 2026-12-11 实测：内网 pypi group 只代理了部分包（simple/build/ 404），
+      # 而 runner 出公网是通的（apk 从 dl-cdn 正常安装）→ 默认用公网 PyPI；
+      # 若以后内网补齐代理，在项目 CI/CD Variables 里覆盖 PYPI_INDEX_URL 即可。
+      : "${PYPI_INDEX_URL:=https://pypi.org/simple}"
+      export PIP_INDEX_URL="$PYPI_INDEX_URL"
+      if [ -n "${PYPI_TRUSTED_HOST:-}" ]; then export PIP_TRUSTED_HOST="$PYPI_TRUSTED_HOST"; fi
+      apk add --no-cache python3 py3-pip
+      # Alpine 的 python3.12 带 PEP 668 标记；构建 job 是一次性容器，允许系统级安装。
+      pip3 install --quiet --break-system-packages build
+  script:
+    - python3 -m build --wheel --outdir dist
+  artifacts:
+    paths:
+      - dist/*.whl
+    expire_in: 1 week
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == "main"'
+
+upload-wheel:
+  stage: upload
+  # 上传只要 curl / date / sha256sum（alpine 基础镜像自带后两者），不需要 Python。
+  image: alpine:3.20
+  # 直接消费 build-wheel 的 artifacts：同一次 pipeline 不会重新构建。
+  needs: [build-wheel]
+  script:
+    - apk add --no-cache curl
+    - |
+      set -eu
+      # 缺变量时立刻失败，并只报变量名（不打印值）。
+      : "${NEXUS_URL:?缺少 CI/CD 变量 NEXUS_URL}"
+      : "${NEXUS_REPO:?缺少 CI/CD 变量 NEXUS_REPO}"
+      : "${NEXUS_USERNAME:?缺少 CI/CD 变量 NEXUS_USERNAME}"
+      : "${NEXUS_PASSWORD:?缺少 CI/CD 变量 NEXUS_PASSWORD}"
+
+      TS=$(date -u +%Y%m%dT%H%M%SZ)
+      DEST="$CI_PROJECT_NAMESPACE/$CI_PROJECT_NAME/$TS"
+      BASE_URL="$NEXUS_URL/repository/$NEXUS_REPO/$DEST"
+      echo "== 上传目标：$BASE_URL"
+
+      found=0
+      for f in dist/*.whl; do
+        [ -f "$f" ] || continue
+        found=1
+        name=$(basename "$f")
+        # 与 wheel 同名上传 .sha256，消费侧可 sha256sum -c 校验。
+        sha256sum "$f" > "$f.sha256"
+        echo "== 上传 $name"
+        curl -fsS -u "$NEXUS_USERNAME:$NEXUS_PASSWORD" --upload-file "$f" "$BASE_URL/$name"
+        curl -fsS -u "$NEXUS_USERNAME:$NEXUS_PASSWORD" --upload-file "$f.sha256" "$BASE_URL/$name.sha256"
+        # 只读 HEAD，显式断言 HTTP 200：上传 2xx 但读不回 200 也算失败。
+        code=$(curl -fsSI -o /dev/null -w '%{http_code}' -u "$NEXUS_USERNAME:$NEXUS_PASSWORD" "$BASE_URL/$name") || code=000
+        [ "$code" = "200" ] || { echo "校验失败：$name 返回 HTTP $code"; exit 1; }
+      done
+      [ "$found" = "1" ] || { echo "dist 下没有 .whl：build-wheel 产物缺失"; exit 1; }
+      echo "== 完成：$DEST"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == "main"'

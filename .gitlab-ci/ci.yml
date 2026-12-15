@@ -1,0 +1,19 @@
+# 仓库级 CI（由 ospo-platform 的 scripts/apply-staging-ci.ps1 生成，可重复执行）。
+#
+# 约定：
+# - 根 .gitlab-ci.yml 与 templates/oss-ci/ 中的版本逐字一致，只 include 本文件；
+# - stages 只在本文件定义，被 include 的 job 文件不重复定义 stages；
+# - Python wheel 构建与 Nexus 上传 job 在同级 jobs/python-wheel.yml。
+include:
+  - local: .gitlab-ci/jobs/python-wheel.yml
+
+stages:
+  - precheck
+  - build
+  - upload
+
+# 预检占位：证明根模板已成功 include 本文件；后续可在本文件替换为真实检查。
+precheck:
+  stage: precheck
+  script:
+    - echo "=== 调用 .gitlab-ci/ci.yml ==="
