@@ -5,20 +5,20 @@
 
 ## Current window
 
-- previous_run: `20261216t031641z-polyglot-a8e30469`
-- previous_scenario: `polyglot`
-- run_id: `20261216t034022z-directory-restructure-f1ae9f03`
-- scenario: `directory-restructure`
-- seed_tag: `fa8dfc87`
+- previous_run: `20261216t034022z-directory-restructure-f1ae9f03`
+- previous_scenario: `directory-restructure`
+- run_id: `20261216t034414z-docs-and-config-4f2a4759`
+- scenario: `docs-and-config`
+- seed_tag: `68380073`
 - profile: `safe`
 - theme: `solar`
-- batch: `hotel`
-- variant: `cross-format review`
+- batch: `golf`
+- variant: `format coverage sweep`
 
 ## What this run verifies
 
-- added lines are visible to the keyword scan
-- the state file advances to the next scenario
+- moved files keep their original content
+- the commit message carries this run id
 - approval merges the run directory into STAGING
 
 ## Rules
@@ -31,5 +31,5 @@
 
 | run | scenario | profile | variant |
 | --- | --- | --- | --- |
-| `20261216t031641z-polyglot-a8e30469` | `polyglot` | previous | - |
-| `20261216t034022z-directory-restructure-f1ae9f03` | `directory-restructure` | `safe` | cross-format review |
+| `20261216t034022z-directory-restructure-f1ae9f03` | `directory-restructure` | previous | - |
+| `20261216t034414z-docs-and-config-4f2a4759` | `docs-and-config` | `safe` | format coverage sweep |

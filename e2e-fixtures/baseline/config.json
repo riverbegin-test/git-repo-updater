@@ -1,27 +1,27 @@
 {
-  "batch": "hotel",
+  "batch": "golf",
   "checks": [
-    "added lines are visible to the keyword scan",
-    "the state file advances to the next scenario",
+    "moved files keep their original content",
+    "the commit message carries this run id",
     "approval merges the run directory into STAGING"
   ],
   "environment": "test",
   "features": [
-    "toml-profile",
     "baseline-update",
-    "sql-schema"
+    "directory-rotation",
+    "shell-check"
   ],
   "fixture": true,
   "limits": {
     "max_operations": 14,
     "retain_run_dirs": 1
   },
-  "previous_run_id": "20261216t031641z-polyglot-a8e30469",
-  "previous_scenario": "polyglot",
+  "previous_run_id": "20261216t034022z-directory-restructure-f1ae9f03",
+  "previous_scenario": "directory-restructure",
   "profile": "safe",
-  "run_id": "20261216t034022z-directory-restructure-f1ae9f03",
-  "scenario": "directory-restructure",
-  "seed_tag": "fa8dfc87",
+  "run_id": "20261216t034414z-docs-and-config-4f2a4759",
+  "scenario": "docs-and-config",
+  "seed_tag": "68380073",
   "theme": "solar",
-  "variant": "cross-format review"
+  "variant": "format coverage sweep"
 }
