@@ -1,27 +1,27 @@
 {
-  "batch": "golf",
+  "batch": "foxtrot",
   "checks": [
-    "moved files keep their original content",
-    "the commit message carries this run id",
-    "approval merges the run directory into STAGING"
+    "deleted paths are gone from the next diff",
+    "the state file advances to the next scenario",
+    "added lines are visible to the keyword scan"
   ],
   "environment": "test",
   "features": [
     "baseline-update",
-    "directory-rotation",
-    "shell-check"
+    "toml-profile",
+    "html-preview"
   ],
   "fixture": true,
   "limits": {
     "max_operations": 14,
     "retain_run_dirs": 1
   },
-  "previous_run_id": "20261216t034022z-directory-restructure-f1ae9f03",
-  "previous_scenario": "directory-restructure",
+  "previous_run_id": "",
+  "previous_scenario": "",
   "profile": "safe",
-  "run_id": "20261216t034414z-docs-and-config-4f2a4759",
-  "scenario": "docs-and-config",
-  "seed_tag": "68380073",
-  "theme": "solar",
+  "run_id": "20261215t154006z-bootstrap-1f316a37",
+  "scenario": "bootstrap",
+  "seed_tag": "60ca99a5",
+  "theme": "quartz",
   "variant": "format coverage sweep"
 }

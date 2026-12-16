@@ -1,0 +1,4 @@
+record_id,run_id,scenario,theme,variant,check,expected
+1,20261215t154006z-bootstrap-1f316a37,bootstrap,quartz,format coverage sweep,deleted paths are gone from the next diff,pass
+2,20261215t154006z-bootstrap-1f316a37,bootstrap,quartz,format coverage sweep,the state file advances to the next scenario,pass
+3,20261215t154006z-bootstrap-1f316a37,bootstrap,quartz,format coverage sweep,added lines are visible to the keyword scan,pass

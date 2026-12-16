@@ -1,0 +1,20 @@
+FIXTURE RUN 20261215t154006z-bootstrap-1f316a37
+==================
+scenario : bootstrap
+profile  : safe
+seed_tag : 60ca99a5
+theme    : quartz
+batch    : foxtrot
+variant  : format coverage sweep
+
+Verify
+------
+  1. deleted paths are gone from the next diff
+  2. the state file advances to the next scenario
+  3. added lines are visible to the keyword scan
+
+Notes
+-----
+This run mixes a README, a JSON config and a CSV sample with five files carried over from the previous run.
+
+Generated for E2E verification only; all paths live under e2e-fixtures/.
