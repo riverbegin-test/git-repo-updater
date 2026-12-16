@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "run_id": "20261216t034414z-docs-and-config-4f2a4759",
-  "scenario_index": 3,
-  "last_run_dir": "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759",
+  "run_id": "20261216t094657z-risk-keywords-add86421",
+  "scenario_index": 4,
+  "last_run_dir": "e2e-fixtures/runs/20261216t094657z-risk-keywords-add86421",
   "files": [
     "e2e-fixtures/baseline/README.md",
     "e2e-fixtures/baseline/config.json",
     "e2e-fixtures/baseline/docs/preview.html",
     "e2e-fixtures/baseline/schema.sql",
     "e2e-fixtures/baseline/scripts/check.sh",
-    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/config/deploy.yaml",
-    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/config/features.json",
-    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/config/project.toml",
-    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/docs/handbook.md",
-    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/docs/preview.html",
-    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/docs/release-notes.txt",
-    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/scripts/docs_check.py",
-    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/src/cmd/main.go"
+    "e2e-fixtures/runs/20261216t094657z-risk-keywords-add86421/config/integration.json",
+    "e2e-fixtures/runs/20261216t094657z-risk-keywords-add86421/config/integration.toml",
+    "e2e-fixtures/runs/20261216t094657z-risk-keywords-add86421/config/policies.yaml",
+    "e2e-fixtures/runs/20261216t094657z-risk-keywords-add86421/data/integration-samples.csv",
+    "e2e-fixtures/runs/20261216t094657z-risk-keywords-add86421/docs/keyword-notes.txt",
+    "e2e-fixtures/runs/20261216t094657z-risk-keywords-add86421/docs/runbook.md",
+    "e2e-fixtures/runs/20261216t094657z-risk-keywords-add86421/scripts/check.py",
+    "e2e-fixtures/runs/20261216t094657z-risk-keywords-add86421/src/main.go"
   ],
   "risk_profile": "safe",
-  "scenario": "docs-and-config",
-  "updated_at": "2026-12-16T03:44:14Z"
+  "scenario": "risk-keywords",
+  "updated_at": "2026-12-16T09:46:57Z"
 }

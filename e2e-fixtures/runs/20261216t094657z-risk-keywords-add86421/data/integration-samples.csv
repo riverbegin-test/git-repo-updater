@@ -1,0 +1,4 @@
+record_id,run_id,scenario,theme,variant,check,expected
+1,20261216t094657z-risk-keywords-add86421,risk-keywords,amber,cross-format review,the baseline files keep a readable history,pass
+2,20261216t094657z-risk-keywords-add86421,risk-keywords,amber,cross-format review,the state file advances to the next scenario,pass
+3,20261216t094657z-risk-keywords-add86421,risk-keywords,amber,cross-format review,approval merges the run directory into STAGING,pass

@@ -5,20 +5,20 @@
 
 ## Current window
 
-- previous_run: `20261216t034022z-directory-restructure-f1ae9f03`
-- previous_scenario: `directory-restructure`
-- run_id: `20261216t034414z-docs-and-config-4f2a4759`
-- scenario: `docs-and-config`
-- seed_tag: `68380073`
+- previous_run: `20261216t034414z-docs-and-config-4f2a4759`
+- previous_scenario: `docs-and-config`
+- run_id: `20261216t094657z-risk-keywords-add86421`
+- scenario: `risk-keywords`
+- seed_tag: `1d0b0574`
 - profile: `safe`
-- theme: `solar`
-- batch: `golf`
-- variant: `format coverage sweep`
+- theme: `amber`
+- batch: `charlie`
+- variant: `cross-format review`
 
 ## What this run verifies
 
-- moved files keep their original content
-- the commit message carries this run id
+- the baseline files keep a readable history
+- the state file advances to the next scenario
 - approval merges the run directory into STAGING
 
 ## Rules
@@ -31,5 +31,5 @@
 
 | run | scenario | profile | variant |
 | --- | --- | --- | --- |
-| `20261216t034022z-directory-restructure-f1ae9f03` | `directory-restructure` | previous | - |
-| `20261216t034414z-docs-and-config-4f2a4759` | `docs-and-config` | `safe` | format coverage sweep |
+| `20261216t034414z-docs-and-config-4f2a4759` | `docs-and-config` | previous | - |
+| `20261216t094657z-risk-keywords-add86421` | `risk-keywords` | `safe` | cross-format review |
