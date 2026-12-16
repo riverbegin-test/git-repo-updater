@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "run_id": "20261216t034022z-directory-restructure-f1ae9f03",
-  "scenario_index": 2,
-  "last_run_dir": "e2e-fixtures/runs/20261216t034022z-directory-restructure-f1ae9f03",
+  "run_id": "20261216t034414z-docs-and-config-4f2a4759",
+  "scenario_index": 3,
+  "last_run_dir": "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759",
   "files": [
     "e2e-fixtures/baseline/README.md",
     "e2e-fixtures/baseline/config.json",
     "e2e-fixtures/baseline/docs/preview.html",
     "e2e-fixtures/baseline/schema.sql",
     "e2e-fixtures/baseline/scripts/check.sh",
-    "e2e-fixtures/runs/20261216t034022z-directory-restructure-f1ae9f03/workspace/app/src/main.go",
-    "e2e-fixtures/runs/20261216t034022z-directory-restructure-f1ae9f03/workspace/app/tools/verify.py",
-    "e2e-fixtures/runs/20261216t034022z-directory-restructure-f1ae9f03/workspace/config/app.json",
-    "e2e-fixtures/runs/20261216t034022z-directory-restructure-f1ae9f03/workspace/config/env.yaml",
-    "e2e-fixtures/runs/20261216t034022z-directory-restructure-f1ae9f03/workspace/config/tooling.toml",
-    "e2e-fixtures/runs/20261216t034022z-directory-restructure-f1ae9f03/workspace/docs/checklist.txt",
-    "e2e-fixtures/runs/20261216t034022z-directory-restructure-f1ae9f03/workspace/docs/guide.md",
-    "e2e-fixtures/runs/20261216t034022z-directory-restructure-f1ae9f03/workspace/ops/run-checks.sh"
+    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/config/deploy.yaml",
+    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/config/features.json",
+    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/config/project.toml",
+    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/docs/handbook.md",
+    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/docs/preview.html",
+    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/docs/release-notes.txt",
+    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/scripts/docs_check.py",
+    "e2e-fixtures/runs/20261216t034414z-docs-and-config-4f2a4759/src/cmd/main.go"
   ],
   "risk_profile": "safe",
-  "scenario": "directory-restructure",
-  "updated_at": "2026-12-16T03:40:22Z"
+  "scenario": "docs-and-config",
+  "updated_at": "2026-12-16T03:44:14Z"
 }
