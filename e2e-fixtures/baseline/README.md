@@ -5,21 +5,21 @@
 
 ## Current window
 
-- previous_run: `(none)`
-- previous_scenario: `(none)`
-- run_id: `20261215t154006z-bootstrap-1f316a37`
-- scenario: `bootstrap`
-- seed_tag: `60ca99a5`
+- previous_run: `20261215t154006z-bootstrap-1f316a37`
+- previous_scenario: `bootstrap`
+- run_id: `20261216t025302z-mixed-basic-9260f3c3`
+- scenario: `mixed-basic`
+- seed_tag: `37b63712`
 - profile: `safe`
-- theme: `quartz`
-- batch: `foxtrot`
+- theme: `amber`
+- batch: `hotel`
 - variant: `format coverage sweep`
 
 ## What this run verifies
 
-- deleted paths are gone from the next diff
+- moved files keep their original content
+- the previous run directory disappears after the next commit
 - the state file advances to the next scenario
-- added lines are visible to the keyword scan
 
 ## Rules
 
@@ -31,4 +31,5 @@
 
 | run | scenario | profile | variant |
 | --- | --- | --- | --- |
-| `20261215t154006z-bootstrap-1f316a37` | `bootstrap` | `safe` | format coverage sweep |
+| `20261215t154006z-bootstrap-1f316a37` | `bootstrap` | previous | - |
+| `20261216t025302z-mixed-basic-9260f3c3` | `mixed-basic` | `safe` | format coverage sweep |

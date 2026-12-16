@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "run_id": "20261215t154006z-bootstrap-1f316a37",
-  "scenario_index": -1,
-  "last_run_dir": "e2e-fixtures/runs/20261215t154006z-bootstrap-1f316a37",
+  "run_id": "20261216t025302z-mixed-basic-9260f3c3",
+  "scenario_index": 0,
+  "last_run_dir": "e2e-fixtures/runs/20261216t025302z-mixed-basic-9260f3c3",
   "files": [
     "e2e-fixtures/baseline/README.md",
     "e2e-fixtures/baseline/config.json",
     "e2e-fixtures/baseline/docs/preview.html",
     "e2e-fixtures/baseline/schema.sql",
     "e2e-fixtures/baseline/scripts/check.sh",
-    "e2e-fixtures/runs/20261215t154006z-bootstrap-1f316a37/config/app.json",
-    "e2e-fixtures/runs/20261215t154006z-bootstrap-1f316a37/config/pipeline.yaml",
-    "e2e-fixtures/runs/20261215t154006z-bootstrap-1f316a37/config/settings.toml",
-    "e2e-fixtures/runs/20261215t154006z-bootstrap-1f316a37/data/requests.csv",
-    "e2e-fixtures/runs/20261215t154006z-bootstrap-1f316a37/docs/README.md",
-    "e2e-fixtures/runs/20261215t154006z-bootstrap-1f316a37/docs/notes.txt",
-    "e2e-fixtures/runs/20261215t154006z-bootstrap-1f316a37/scripts/check.py",
-    "e2e-fixtures/runs/20261215t154006z-bootstrap-1f316a37/src/main.go"
+    "e2e-fixtures/runs/20261216t025302z-mixed-basic-9260f3c3/config/app.json",
+    "e2e-fixtures/runs/20261216t025302z-mixed-basic-9260f3c3/config/pipeline.yaml",
+    "e2e-fixtures/runs/20261216t025302z-mixed-basic-9260f3c3/config/settings.toml",
+    "e2e-fixtures/runs/20261216t025302z-mixed-basic-9260f3c3/data/requests.csv",
+    "e2e-fixtures/runs/20261216t025302z-mixed-basic-9260f3c3/docs/README.md",
+    "e2e-fixtures/runs/20261216t025302z-mixed-basic-9260f3c3/docs/notes.txt",
+    "e2e-fixtures/runs/20261216t025302z-mixed-basic-9260f3c3/scripts/check.py",
+    "e2e-fixtures/runs/20261216t025302z-mixed-basic-9260f3c3/src/main.go"
   ],
   "risk_profile": "safe",
-  "scenario": "bootstrap",
-  "updated_at": "2026-12-15T15:40:06Z"
+  "scenario": "mixed-basic",
+  "updated_at": "2026-12-16T02:53:02Z"
 }
