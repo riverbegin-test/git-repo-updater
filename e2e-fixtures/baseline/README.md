@@ -5,21 +5,21 @@
 
 ## Current window
 
-- previous_run: `20261215t154006z-bootstrap-1f316a37`
-- previous_scenario: `bootstrap`
-- run_id: `20261216t084919z-mixed-basic-f1662f04`
-- scenario: `mixed-basic`
-- seed_tag: `224daa5c`
+- previous_run: `20261216t034022z-directory-restructure-f1ae9f03`
+- previous_scenario: `directory-restructure`
+- run_id: `20261216t034414z-docs-and-config-4f2a4759`
+- scenario: `docs-and-config`
+- seed_tag: `68380073`
 - profile: `safe`
-- theme: `orbit`
-- batch: `charlie`
-- variant: `directory rotation`
+- theme: `solar`
+- batch: `golf`
+- variant: `format coverage sweep`
 
 ## What this run verifies
 
+- moved files keep their original content
 - the commit message carries this run id
-- docs, config, source and data formats change together
-- the review page groups files by run directory
+- approval merges the run directory into STAGING
 
 ## Rules
 
@@ -31,5 +31,5 @@
 
 | run | scenario | profile | variant |
 | --- | --- | --- | --- |
-| `20261215t154006z-bootstrap-1f316a37` | `bootstrap` | previous | - |
-| `20261216t084919z-mixed-basic-f1662f04` | `mixed-basic` | `safe` | directory rotation |
+| `20261216t034022z-directory-restructure-f1ae9f03` | `directory-restructure` | previous | - |
+| `20261216t034414z-docs-and-config-4f2a4759` | `docs-and-config` | `safe` | format coverage sweep |
