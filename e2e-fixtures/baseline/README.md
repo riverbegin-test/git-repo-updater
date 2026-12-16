@@ -5,21 +5,21 @@
 
 ## Current window
 
-- previous_run: `20261216t034414z-docs-and-config-4f2a4759`
-- previous_scenario: `docs-and-config`
-- run_id: `20261216t094657z-risk-keywords-add86421`
-- scenario: `risk-keywords`
-- seed_tag: `1d0b0574`
+- previous_run: `20261216t094657z-risk-keywords-add86421`
+- previous_scenario: `risk-keywords`
+- run_id: `20261216t095520z-mixed-basic-86219edb`
+- scenario: `mixed-basic`
+- seed_tag: `3e2ab15e`
 - profile: `safe`
-- theme: `amber`
-- batch: `charlie`
-- variant: `cross-format review`
+- theme: `orbit`
+- batch: `hotel`
+- variant: `diff readability`
 
 ## What this run verifies
 
+- deleted paths are gone from the next diff
 - the baseline files keep a readable history
-- the state file advances to the next scenario
-- approval merges the run directory into STAGING
+- docs, config, source and data formats change together
 
 ## Rules
 
@@ -31,5 +31,5 @@
 
 | run | scenario | profile | variant |
 | --- | --- | --- | --- |
-| `20261216t034414z-docs-and-config-4f2a4759` | `docs-and-config` | previous | - |
-| `20261216t094657z-risk-keywords-add86421` | `risk-keywords` | `safe` | cross-format review |
+| `20261216t094657z-risk-keywords-add86421` | `risk-keywords` | previous | - |
+| `20261216t095520z-mixed-basic-86219edb` | `mixed-basic` | `safe` | diff readability |
