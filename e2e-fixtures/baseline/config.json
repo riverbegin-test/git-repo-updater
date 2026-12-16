@@ -1,27 +1,27 @@
 {
-  "batch": "delta",
+  "batch": "hotel",
   "checks": [
-    "the baseline files keep a readable history",
     "added lines are visible to the keyword scan",
-    "moved files keep their original content"
+    "the state file advances to the next scenario",
+    "approval merges the run directory into STAGING"
   ],
   "environment": "test",
   "features": [
     "toml-profile",
-    "yaml-matrix",
-    "baseline-update"
+    "baseline-update",
+    "sql-schema"
   ],
   "fixture": true,
   "limits": {
     "max_operations": 14,
     "retain_run_dirs": 1
   },
-  "previous_run_id": "20261216t025302z-mixed-basic-9260f3c3",
-  "previous_scenario": "mixed-basic",
+  "previous_run_id": "20261216t031641z-polyglot-a8e30469",
+  "previous_scenario": "polyglot",
   "profile": "safe",
-  "run_id": "20261216t031641z-polyglot-a8e30469",
-  "scenario": "polyglot",
-  "seed_tag": "4bf8db34",
-  "theme": "meadow",
-  "variant": "stale-fixture cleanup"
+  "run_id": "20261216t034022z-directory-restructure-f1ae9f03",
+  "scenario": "directory-restructure",
+  "seed_tag": "fa8dfc87",
+  "theme": "solar",
+  "variant": "cross-format review"
 }

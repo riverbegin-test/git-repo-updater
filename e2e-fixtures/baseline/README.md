@@ -5,21 +5,21 @@
 
 ## Current window
 
-- previous_run: `20261216t025302z-mixed-basic-9260f3c3`
-- previous_scenario: `mixed-basic`
-- run_id: `20261216t031641z-polyglot-a8e30469`
-- scenario: `polyglot`
-- seed_tag: `4bf8db34`
+- previous_run: `20261216t031641z-polyglot-a8e30469`
+- previous_scenario: `polyglot`
+- run_id: `20261216t034022z-directory-restructure-f1ae9f03`
+- scenario: `directory-restructure`
+- seed_tag: `fa8dfc87`
 - profile: `safe`
-- theme: `meadow`
-- batch: `delta`
-- variant: `stale-fixture cleanup`
+- theme: `solar`
+- batch: `hotel`
+- variant: `cross-format review`
 
 ## What this run verifies
 
-- the baseline files keep a readable history
 - added lines are visible to the keyword scan
-- moved files keep their original content
+- the state file advances to the next scenario
+- approval merges the run directory into STAGING
 
 ## Rules
 
@@ -31,5 +31,5 @@
 
 | run | scenario | profile | variant |
 | --- | --- | --- | --- |
-| `20261216t025302z-mixed-basic-9260f3c3` | `mixed-basic` | previous | - |
-| `20261216t031641z-polyglot-a8e30469` | `polyglot` | `safe` | stale-fixture cleanup |
+| `20261216t031641z-polyglot-a8e30469` | `polyglot` | previous | - |
+| `20261216t034022z-directory-restructure-f1ae9f03` | `directory-restructure` | `safe` | cross-format review |
