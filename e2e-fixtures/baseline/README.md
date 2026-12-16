@@ -5,21 +5,21 @@
 
 ## Current window
 
-- previous_run: `(none)`
-- previous_scenario: `(none)`
-- run_id: `20261215t154006z-bootstrap-1f316a37`
-- scenario: `bootstrap`
-- seed_tag: `60ca99a5`
+- previous_run: `20261215t154006z-bootstrap-1f316a37`
+- previous_scenario: `bootstrap`
+- run_id: `20261216t084919z-mixed-basic-f1662f04`
+- scenario: `mixed-basic`
+- seed_tag: `224daa5c`
 - profile: `safe`
-- theme: `quartz`
-- batch: `foxtrot`
-- variant: `format coverage sweep`
+- theme: `orbit`
+- batch: `charlie`
+- variant: `directory rotation`
 
 ## What this run verifies
 
-- deleted paths are gone from the next diff
-- the state file advances to the next scenario
-- added lines are visible to the keyword scan
+- the commit message carries this run id
+- docs, config, source and data formats change together
+- the review page groups files by run directory
 
 ## Rules
 
@@ -31,4 +31,5 @@
 
 | run | scenario | profile | variant |
 | --- | --- | --- | --- |
-| `20261215t154006z-bootstrap-1f316a37` | `bootstrap` | `safe` | format coverage sweep |
+| `20261215t154006z-bootstrap-1f316a37` | `bootstrap` | previous | - |
+| `20261216t084919z-mixed-basic-f1662f04` | `mixed-basic` | `safe` | directory rotation |
