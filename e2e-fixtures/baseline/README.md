@@ -5,21 +5,21 @@
 
 ## Current window
 
-- previous_run: `20261215t154006z-bootstrap-1f316a37`
-- previous_scenario: `bootstrap`
-- run_id: `20261216t025302z-mixed-basic-9260f3c3`
-- scenario: `mixed-basic`
-- seed_tag: `37b63712`
+- previous_run: `20261216t025302z-mixed-basic-9260f3c3`
+- previous_scenario: `mixed-basic`
+- run_id: `20261216t031641z-polyglot-a8e30469`
+- scenario: `polyglot`
+- seed_tag: `4bf8db34`
 - profile: `safe`
-- theme: `amber`
-- batch: `hotel`
-- variant: `format coverage sweep`
+- theme: `meadow`
+- batch: `delta`
+- variant: `stale-fixture cleanup`
 
 ## What this run verifies
 
+- the baseline files keep a readable history
+- added lines are visible to the keyword scan
 - moved files keep their original content
-- the previous run directory disappears after the next commit
-- the state file advances to the next scenario
 
 ## Rules
 
@@ -31,5 +31,5 @@
 
 | run | scenario | profile | variant |
 | --- | --- | --- | --- |
-| `20261215t154006z-bootstrap-1f316a37` | `bootstrap` | previous | - |
-| `20261216t025302z-mixed-basic-9260f3c3` | `mixed-basic` | `safe` | format coverage sweep |
+| `20261216t025302z-mixed-basic-9260f3c3` | `mixed-basic` | previous | - |
+| `20261216t031641z-polyglot-a8e30469` | `polyglot` | `safe` | stale-fixture cleanup |

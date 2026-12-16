@@ -1,4 +1,0 @@
-record_id,run_id,scenario,theme,variant,check,expected
-1,20261216t025302z-mixed-basic-9260f3c3,mixed-basic,amber,format coverage sweep,moved files keep their original content,pass
-2,20261216t025302z-mixed-basic-9260f3c3,mixed-basic,amber,format coverage sweep,the previous run directory disappears after the next commit,pass
-3,20261216t025302z-mixed-basic-9260f3c3,mixed-basic,amber,format coverage sweep,the state file advances to the next scenario,pass
