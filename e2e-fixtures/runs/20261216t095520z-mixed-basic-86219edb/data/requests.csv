@@ -1,0 +1,4 @@
+record_id,run_id,scenario,theme,variant,check,expected
+1,20261216t095520z-mixed-basic-86219edb,mixed-basic,orbit,diff readability,deleted paths are gone from the next diff,pass
+2,20261216t095520z-mixed-basic-86219edb,mixed-basic,orbit,diff readability,the baseline files keep a readable history,pass
+3,20261216t095520z-mixed-basic-86219edb,mixed-basic,orbit,diff readability,"docs, config, source and data formats change together",pass
