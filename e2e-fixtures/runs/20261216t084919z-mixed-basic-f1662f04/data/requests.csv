@@ -1,0 +1,4 @@
+record_id,run_id,scenario,theme,variant,check,expected
+1,20261216t084919z-mixed-basic-f1662f04,mixed-basic,orbit,directory rotation,the commit message carries this run id,pass
+2,20261216t084919z-mixed-basic-f1662f04,mixed-basic,orbit,directory rotation,"docs, config, source and data formats change together",pass
+3,20261216t084919z-mixed-basic-f1662f04,mixed-basic,orbit,directory rotation,the review page groups files by run directory,pass
