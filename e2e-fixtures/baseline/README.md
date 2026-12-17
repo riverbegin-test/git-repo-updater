@@ -5,21 +5,21 @@
 
 ## Current window
 
-- previous_run: `20261216t094657z-risk-keywords-add86421`
-- previous_scenario: `risk-keywords`
-- run_id: `20261216t095520z-mixed-basic-86219edb`
-- scenario: `mixed-basic`
-- seed_tag: `3e2ab15e`
+- previous_run: `20261216t095520z-mixed-basic-86219edb`
+- previous_scenario: `mixed-basic`
+- run_id: `20261217t095645z-polyglot-1465799c`
+- scenario: `polyglot`
+- seed_tag: `8bfd75c7`
 - profile: `safe`
-- theme: `orbit`
-- batch: `hotel`
-- variant: `diff readability`
+- theme: `cobalt`
+- batch: `foxtrot`
+- variant: `stale-fixture cleanup`
 
 ## What this run verifies
 
-- deleted paths are gone from the next diff
-- the baseline files keep a readable history
 - docs, config, source and data formats change together
+- approval merges the run directory into STAGING
+- the review page groups files by run directory
 
 ## Rules
 
@@ -31,5 +31,5 @@
 
 | run | scenario | profile | variant |
 | --- | --- | --- | --- |
-| `20261216t094657z-risk-keywords-add86421` | `risk-keywords` | previous | - |
-| `20261216t095520z-mixed-basic-86219edb` | `mixed-basic` | `safe` | diff readability |
+| `20261216t095520z-mixed-basic-86219edb` | `mixed-basic` | previous | - |
+| `20261217t095645z-polyglot-1465799c` | `polyglot` | `safe` | stale-fixture cleanup |
