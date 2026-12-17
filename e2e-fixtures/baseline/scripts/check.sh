@@ -2,7 +2,7 @@
 # E2E fixture baseline check script (test-only). No network, no writes.
 set -eu
 
-RUN_ID="20261216t031641z-polyglot-a8e30469"
+RUN_ID="20261217t095645z-polyglot-1465799c"
 SCENARIO="polyglot"
 PROFILE="safe"
 VARIANT="stale-fixture cleanup"
@@ -14,8 +14,8 @@ test -n "$RUN_ID"
 test -n "$SCENARIO"
 
 # Each run appends one generated assertion below.
-printf 'assertion 1: %s\n' "the baseline files keep a readable history"
-printf 'assertion 2: %s\n' "added lines are visible to the keyword scan"
-printf 'assertion 3: %s\n' "moved files keep their original content"
+printf 'assertion 1: %s\n' "docs, config, source and data formats change together"
+printf 'assertion 2: %s\n' "approval merges the run directory into STAGING"
+printf 'assertion 3: %s\n' "the review page groups files by run directory"
 
 exit 0
