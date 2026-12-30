@@ -1,0 +1,20 @@
+FIXTURE RUN 20261230t095418z-bootstrap-68b81b79
+==================
+scenario : bootstrap
+profile  : safe
+seed_tag : 9f3993ca
+theme    : willow
+batch    : charlie
+variant  : cross-format review
+
+Verify
+------
+  1. moved files keep their original content
+  2. docs, config, source and data formats change together
+  3. the previous run directory disappears after the next commit
+
+Notes
+-----
+This run mixes a README, a JSON config and a CSV sample with five files carried over from the previous run.
+
+Generated for E2E verification only; all paths live under e2e-fixtures/.

@@ -1,0 +1,4 @@
+record_id,run_id,scenario,theme,variant,check,expected
+1,20261230t095418z-bootstrap-68b81b79,bootstrap,willow,cross-format review,moved files keep their original content,pass
+2,20261230t095418z-bootstrap-68b81b79,bootstrap,willow,cross-format review,"docs, config, source and data formats change together",pass
+3,20261230t095418z-bootstrap-68b81b79,bootstrap,willow,cross-format review,the previous run directory disappears after the next commit,pass

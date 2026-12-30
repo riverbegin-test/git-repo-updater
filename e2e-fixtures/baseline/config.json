@@ -1,0 +1,27 @@
+{
+  "batch": "charlie",
+  "checks": [
+    "moved files keep their original content",
+    "docs, config, source and data formats change together",
+    "the previous run directory disappears after the next commit"
+  ],
+  "environment": "test",
+  "features": [
+    "baseline-update",
+    "html-preview",
+    "polyglot-scan"
+  ],
+  "fixture": true,
+  "limits": {
+    "max_operations": 14,
+    "retain_run_dirs": 1
+  },
+  "previous_run_id": "",
+  "previous_scenario": "",
+  "profile": "safe",
+  "run_id": "20261230t095418z-bootstrap-68b81b79",
+  "scenario": "bootstrap",
+  "seed_tag": "9f3993ca",
+  "theme": "willow",
+  "variant": "cross-format review"
+}

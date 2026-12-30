@@ -1,0 +1,17 @@
+# E2E fixture configuration (test-only).
+fixture: true
+run_id: "20261230t095418z-bootstrap-68b81b79"
+scenario: "bootstrap"
+seed_tag: "9f3993ca"
+profile: "safe"
+theme: "willow"
+batch: "charlie"
+variant: "cross-format review"
+checks:
+  - "moved files keep their original content"
+  - "docs, config, source and data formats change together"
+  - "the previous run directory disappears after the next commit"
+features:
+  - "baseline-update"
+  - "html-preview"
+  - "polyglot-scan"
